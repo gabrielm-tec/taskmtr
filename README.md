@@ -4,6 +4,18 @@
 
 [Português brasileiro](README.pt-BR.md) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Translations](TRANSLATING.md)
 
+## Why I built Task Meter
+
+I missed having a task manager that combined detailed system monitoring and process controls while staying light enough for an older laptop. I wanted to be able to spot a busy process, check a graph and adjust its priority in the same window. If you're moving to Linux from Windows, the layout and optional Ctrl+Shift+Esc shortcut should feel familiar.
+
+## Desktop support and roadmap
+
+I designed Task Meter for **XFCE**. XFCE on X11 remains the reference for usability and resource use. The goal is to run on any Linux distribution, regardless of desktop environment.
+
+- **Tested** — XFCE on X11 and the GTK Wayland backend under Weston. The Wayland tray was tested with a simulated panel.
+- **Next** — Test KDE Plasma on Kubuntu and GNOME on Fedora Workstation in native Wayland sessions. Check scaling, themes, shortcuts, authorization and window recovery with and without a tray.
+- **Ongoing** — Compare CPU and memory use against XFCE and document distribution-specific setup and limitations.
+
 ![Task Meter desktop integration settings in Brazilian Portuguese](docs/settings.png)
 
 ## What it does
@@ -49,7 +61,7 @@ sh verificar.sh
 sh build-deb.sh
 ```
 
-The source-only GUI does not install privileged helpers. No NVIDIA driver or tool is bundled. GPU telemetry depends on the available hardware and permissions. Full Plasma and GNOME sessions still need end-to-end testing.
+The source-only GUI does not install privileged helpers. No NVIDIA driver or tool is bundled. GPU telemetry depends on the available hardware and permissions.
 
 ## License and credits
 

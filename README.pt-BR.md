@@ -4,6 +4,18 @@ Gerenciador de tarefas para Linux em português brasileiro e inglês americano, 
 
 [English](README.md) · [Guia de testes](TESTES-VM.md) · [Traduções](TRANSLATING.md)
 
+## Por que criei o Task Meter
+
+Senti falta de um gerenciador de tarefas completo e leve o suficiente para usar até em um notebook antigo. Queria identificar um processo que estivesse consumindo muita CPU, conferir o gráfico e ajustar a prioridade sem sair da janela. Para quem está chegando ao Linux vindo do Windows, a disposição das abas e o atalho opcional Ctrl+Shift+Esc ajudam a encontrar essas funções logo de cara.
+
+## Ambientes gráficos e próximos passos
+
+Pensei o Task Meter para o **XFCE**. O XFCE em X11 continua sendo a referência para a interface e o consumo de recursos. A meta é que o aplicativo rode em qualquer distribuição Linux, independentemente do ambiente gráfico.
+
+- **Já testado** — XFCE em X11 e a interface GTK em Wayland com Weston. O teste da bandeja em Wayland usou um painel simulado.
+- **Próximos testes** — Validar o KDE Plasma no Kubuntu e o GNOME no Fedora Workstation em sessões Wayland nativas. Conferir escala, temas, atalhos, autorização e restauração da janela com e sem bandeja.
+- **Acompanhamento** — Comparar o uso de CPU e memória com o XFCE e documentar particularidades e limitações de cada distribuição.
+
 ## Licença
 
 O código original do Task Meter é software livre. Você pode redistribuí-lo e modificá-lo sob os termos da GNU General Public License publicada pela Free Software Foundation, versão 3 ou, a seu critério, qualquer versão posterior (SPDX `GPL-3.0-or-later`). O programa é distribuído sem garantia. Consulte [LICENSE](LICENSE). Componentes externos mantêm suas licenças. Os avisos da biblioteca padrão do Rust estão em [RUST-NOTICES.txt](RUST-NOTICES.txt).
