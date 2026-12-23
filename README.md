@@ -1,0 +1,57 @@
+# Task Meter
+
+**taskmtr** is a lightweight Linux task manager built with GTK 3. XFCE on X11 is the reference desktop. This is an independent project, unaffiliated with XFCE or Microsoft.
+
+[Português brasileiro](README.pt-BR.md) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Translations](TRANSLATING.md)
+
+![Task Meter desktop integration settings in Brazilian Portuguese](docs/settings.png)
+
+## What it does
+
+- Inspect processes and live CPU, memory, storage, network and GPU activity where supported.
+- Adjust priorities, CPU affinity and scheduling, start tasks and manage systemd services.
+- View startup applications and user sessions. Choose the refresh interval, graph detail, theme and language.
+- Keep a small graph in compatible panels. X11 uses XEmbed. Wayland StatusNotifierItem support is experimental.
+
+## Install the beta on Debian-based Linux (amd64)
+
+From the directory containing the downloaded release package, run
+
+```sh
+sudo apt install ./taskmtr_0.1.0~beta1_amd64.deb
+taskmtr
+```
+
+Start Task Meter as a regular user. The package includes a separate Polkit helper for supported process actions. System service authorization is handled by systemd.
+
+## Desktop integration
+
+Under Settings → Desktop integration, choose Ctrl+Shift+Esc or record a custom shortcut. XFCE asks before an existing application shortcut is replaced. Task Meter saves the original command for restoration. The separate default option redirects the XFCE launcher ID for your account. It does not replace the xfce4-taskmanager executable. On other desktops use the shortcut settings panel and assign the command `taskmtr`.
+
+Restore both settings before removing the package with `sudo apt remove taskmtr`. If already removed, reinstall to restore them or reset the shortcut from XFCE Keyboard settings and remove only the per-user xfce4-taskmanager.desktop file marked X-TaskMeter-Override=true.
+
+## Run from source
+
+Linux, Python 3.10+, PyGObject, GTK 3 and Cairo are required. Debian-based example:
+
+```sh
+sudo apt install python3 python3-gi python3-gi-cairo python3-cairo gir1.2-gtk-3.0 iproute2 gettext
+sh translations.sh
+python3 taskmtr.py
+```
+
+Optional native modules accelerate collection and table rendering. Build locally on amd64 with a C compiler, Rust, pkg-config, Python development headers and GTK 3 development headers. No Cargo dependencies are needed.
+
+```sh
+sh build-rust.sh
+sh build-gtk.sh
+sh verificar.sh
+sh build-deb.sh
+```
+
+The source-only GUI does not install privileged helpers. No NVIDIA driver or tool is bundled. GPU telemetry depends on the available hardware and permissions. Full Plasma and GNOME sessions still need end-to-end testing.
+
+## License and credits
+
+Original code is released under [GPL-3.0-or-later](LICENSE). GTK, GLib, PyGObject, Cairo, Pango, Python, Rust and other dependencies retain their respective licenses. See the [component credits](README.pt-BR.md) and [Rust notices](RUST-NOTICES.txt).
+

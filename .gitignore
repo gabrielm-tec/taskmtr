@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+*.deb
+*.rpm
+*.tmp
+*.log
+*.zip
+.env
+.venv/
+dist/
+build/
+

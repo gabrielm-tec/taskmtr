@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <vendor>Task Meter</vendor>
+  <action id="org.taskmtr.process">
+    <description>Manage selected processes with Task Meter</description>
+    <description xml:lang="pt_BR">Gerenciar processos selecionados com o Task Meter</description>
+    <message>Authentication is required to apply the confirmed process operation in Task Meter.</message>
+    <message xml:lang="pt_BR">Autentique-se para aplicar a operação de processo confirmada no Task Meter.</message>
+    <icon_name>utilities-system-monitor</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/taskmtr-task</annotate>
+  </action>
+</policyconfig>

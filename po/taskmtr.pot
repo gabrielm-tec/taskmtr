@@ -1,0 +1,1032 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the taskmtr package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: taskmtr\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 16:40-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: integration.py:39 integration.py:188
+msgid "This launcher was customized. No changes made."
+msgstr ""
+
+#: integration.py:67
+msgid "Invalid shortcut backup."
+msgstr ""
+
+#: integration.py:86
+msgid "This shortcut changed outside Task Meter. Forget the backup and keep the current assignment?"
+msgstr ""
+
+#: integration.py:96 integration.py:131
+msgid "Use a modifier and a key."
+msgstr ""
+
+#: integration.py:105
+msgid "This shortcut belongs to the window manager. Choose another."
+msgstr ""
+
+#: integration.py:110
+msgid "Replace this shortcut? The previous command will be saved."
+msgstr ""
+
+#: integration.py:113
+msgid "Shortcuts changed. Try again."
+msgstr ""
+
+#: integration.py:129
+msgid "Press a shortcut"
+msgstr ""
+
+#: integration.py:130 task_ui.py:20 task_ui.py:47 taskmtr.py:467
+msgid "Cancel"
+msgstr ""
+
+#: integration.py:150 integration.py:176
+msgid "Desktop integration"
+msgstr ""
+
+#: integration.py:158 controls.py:283 task_ui.py:170 pages.py:493
+msgid "Operation failed"
+msgstr ""
+
+#: integration.py:163
+msgid "Open as a regular user to change desktop shortcuts."
+msgstr ""
+
+#: integration.py:166 integration.py:192
+msgid "Global shortcut"
+msgstr ""
+
+#: integration.py:167
+msgid "Assign Ctrl+Shift+Esc or another shortcut to taskmtr in your desktop settings. Install Task Meter first."
+msgstr ""
+
+#: integration.py:173
+msgid "Open settings"
+msgstr ""
+
+#: integration.py:176 task_ui.py:80
+msgid "Apply"
+msgstr ""
+
+#: integration.py:178
+msgid "Default task manager"
+msgstr ""
+
+#: integration.py:179
+msgid "Redirect the XFCE task manager launcher for this account. Direct commands and shortcuts are separate."
+msgstr ""
+
+#: integration.py:190 integration.py:191 integration.py:209 controls.py:241
+msgid "Restore"
+msgstr ""
+
+#: integration.py:190 integration.py:191
+msgid "Set as default"
+msgstr ""
+
+#: integration.py:193
+msgid "Choose a shortcut or restore its previous command."
+msgstr ""
+
+#: integration.py:208
+msgid "Custom…"
+msgstr ""
+
+#: controls.py:105 taskmtr.py:490
+msgid "Preference only valid for this session"
+msgstr ""
+
+#: controls.py:117 pages.py:17
+msgid "Settings"
+msgstr ""
+
+#: controls.py:169
+msgid "Appearance"
+msgstr ""
+
+#: controls.py:170
+msgid "App theme"
+msgstr ""
+
+#: controls.py:170
+msgid "Applies only to Task Meter."
+msgstr ""
+
+#: controls.py:174 pages.py:143
+msgid "System default"
+msgstr ""
+
+#: controls.py:175
+msgid "Light"
+msgstr ""
+
+#: controls.py:176
+msgid "Dark"
+msgstr ""
+
+#: controls.py:188
+msgid "Language"
+msgstr ""
+
+#: controls.py:189
+msgid "General"
+msgstr ""
+
+#: controls.py:190
+msgid "Default start page"
+msgstr ""
+
+#: controls.py:192
+msgid "Real-time update speed"
+msgstr ""
+
+#: controls.py:193
+msgid "Use Pause on the toolbar to freeze readings."
+msgstr ""
+
+#: controls.py:194
+msgid "High (0.5 s)"
+msgstr ""
+
+#: controls.py:194
+msgid "Normal (1 s)"
+msgstr ""
+
+#: controls.py:194
+msgid "Low (4 s)"
+msgstr ""
+
+#: controls.py:195 controls.py:429
+msgid "Always on top"
+msgstr ""
+
+#: controls.py:196
+msgid "Start minimized"
+msgstr ""
+
+#: controls.py:199
+msgid "Display"
+msgstr ""
+
+#: controls.py:200 controls.py:418
+msgid "Group processes by app"
+msgstr ""
+
+#: controls.py:201
+msgid "Highlight resource usage"
+msgstr ""
+
+#: controls.py:202
+msgid "Performance graphs"
+msgstr ""
+
+#: controls.py:203 controls.py:427
+msgid "Main graph"
+msgstr ""
+
+#: controls.py:204 controls.py:428
+msgid "Small graphs in the resource list"
+msgstr ""
+
+#: controls.py:205
+msgid "Showing small graphs uses more CPU."
+msgstr ""
+
+#: controls.py:206
+msgid "Notification area"
+msgstr ""
+
+#: controls.py:207
+msgid "Tray graph"
+msgstr ""
+
+#: controls.py:207
+msgid "Blue bars show CPU history. The orange line shows memory usage."
+msgstr ""
+
+#: controls.py:208
+msgid "Hide from taskbar when minimized"
+msgstr ""
+
+#: controls.py:209 task_ui.py:203
+msgid "Only available when the tray icon is connected."
+msgstr ""
+
+#: controls.py:210 taskmtr.py:271
+msgid "Hardware"
+msgstr ""
+
+#: controls.py:211
+msgid "GPU monitoring"
+msgstr ""
+
+#: controls.py:212
+msgid "Configure NVIDIA integration…"
+msgstr ""
+
+#: controls.py:217 controls.py:241
+msgid "Restore display defaults"
+msgstr ""
+
+#: controls.py:241
+msgid "Language and GPU settings will be kept."
+msgstr ""
+
+#: controls.py:376
+msgid "Collapse"
+msgstr ""
+
+#: controls.py:376
+msgid "Expand"
+msgstr ""
+
+#: controls.py:383 taskmtr.py:503
+msgid "Force end (SIGKILL)"
+msgstr ""
+
+#: controls.py:384 taskmtr.py:504
+msgid "End process tree"
+msgstr ""
+
+#: controls.py:387 task_ui.py:78
+msgid "Set priority"
+msgstr ""
+
+#: controls.py:388 task_ui.py:79
+msgid "Set affinity"
+msgstr ""
+
+#: controls.py:398
+msgid "Open file location"
+msgstr ""
+
+#: controls.py:401
+msgid "Copy PID"
+msgstr ""
+
+#: controls.py:403
+msgid "Copy service name"
+msgstr ""
+
+#: controls.py:415
+msgid "Copy row"
+msgstr ""
+
+#: controls.py:426 taskmtr.py:174 monitor.py:120 devices.py:198
+msgid "Logical processors"
+msgstr ""
+
+#: controls.py:436
+msgid "Copy performance data"
+msgstr ""
+
+#: controls.py:455 task_ui.py:137
+msgid "May require administrator authorization."
+msgstr ""
+
+#: taskops.py:16
+msgid "Enter a program name."
+msgstr ""
+
+#: taskops.py:27
+msgid "Select a process."
+msgstr ""
+
+#: taskops.py:41
+msgid "Protected process or special scheduling policy."
+msgstr ""
+
+#: taskops.py:43
+#, python-brace-format
+msgid "Partial change. Updated targets: {count}. Refresh before retrying."
+msgstr ""
+
+#: taskops.py:45
+msgid "The process has changed."
+msgstr ""
+
+#: taskops.py:47
+msgid "Too many processes in the tree."
+msgstr ""
+
+#: taskops.py:48 task_ui.py:76 taskmtr.py:501
+msgid "Action unavailable"
+msgstr ""
+
+#: taskops.py:62
+msgid "Install the full Task Meter .deb package to authorize this operation."
+msgstr ""
+
+#: taskops.py:68
+msgid "Authorization timed out. Check the current state before retrying."
+msgstr ""
+
+#: taskops.py:80
+msgid "Authorization cancelled."
+msgstr ""
+
+#: taskops.py:82
+msgid "Authorization failed. Check the Polkit agent in your desktop session."
+msgstr ""
+
+#: taskops.py:83
+msgid "The administrative helper rejected the operation."
+msgstr ""
+
+#: task_ui.py:33 task_ui.py:245 taskmtr.py:161 taskmtr.py:169
+msgid "Run new task"
+msgstr ""
+
+#: task_ui.py:33
+msgid "Run"
+msgstr ""
+
+#: task_ui.py:40
+msgid "Program and arguments"
+msgstr ""
+
+#: task_ui.py:43
+msgid "Browse…"
+msgstr ""
+
+#: task_ui.py:45
+msgid "Choose a program"
+msgstr ""
+
+#: task_ui.py:48
+msgid "Open"
+msgstr ""
+
+#: task_ui.py:56
+msgid "Programs launched here will run as root."
+msgstr ""
+
+#: task_ui.py:57
+msgid "Runs as your user, without a shell. Quote paths containing spaces."
+msgstr ""
+
+#: task_ui.py:65
+msgid "Could not start task"
+msgstr ""
+
+#: task_ui.py:78 taskmtr.py:165 pages.py:298
+msgid "Efficiency mode"
+msgstr ""
+
+#: task_ui.py:84 taskmtr.py:485 pages.py:309 pages.py:501
+msgid "Enable"
+msgstr ""
+
+#: task_ui.py:84 pages.py:111 pages.py:309 pages.py:501
+msgid "Disable"
+msgstr ""
+
+#: task_ui.py:86
+msgid "Use SCHED_BATCH to favor interactive tasks. This may reduce responsiveness. It does not cap CPU usage."
+msgstr ""
+
+#: task_ui.py:88
+msgid "Restore normal Linux scheduling (SCHED_OTHER)."
+msgstr ""
+
+#: task_ui.py:92
+msgid "Priority (nice)"
+msgstr ""
+
+#: task_ui.py:98
+msgid "Lower numbers mean higher priority. Increasing priority, even to undo a change, may require additional permissions."
+msgstr ""
+
+#: task_ui.py:101
+msgid "Allowed logical processors"
+msgstr ""
+
+#: task_ui.py:118
+msgid "Select all"
+msgstr ""
+
+#: task_ui.py:123
+msgid "Applies to all current threads of this process."
+msgstr ""
+
+#: task_ui.py:158
+msgid "Permission denied. Retry this operation with administrator authorization?"
+msgstr ""
+
+#: task_ui.py:160 taskmtr.py:456 taskmtr.py:597
+#, python-brace-format
+msgid "Processes: {count}"
+msgstr ""
+
+#: task_ui.py:161
+msgid "Authorize"
+msgstr ""
+
+#: task_ui.py:244
+msgid "Show Task Meter"
+msgstr ""
+
+#: task_ui.py:248
+msgid "Quit"
+msgstr ""
+
+#: task_ui.py:282
+msgid "Paused"
+msgstr ""
+
+#: task_ui.py:283 taskmtr.py:681 taskmtr.py:702 pages.py:120 pages.py:123
+#: pages.py:127 pages.py:403 devices.py:199
+msgid "Memory"
+msgstr ""
+
+#: taskmtr.py:80
+msgid "Task Meter — Task Manager"
+msgstr ""
+
+#: taskmtr.py:110
+msgid "Search by name, user or PID"
+msgstr ""
+
+#: taskmtr.py:121
+msgid "Administrator mode (root)"
+msgstr ""
+
+#: taskmtr.py:122
+msgid "Changes can affect all users. New tasks will also run as root."
+msgstr ""
+
+#: taskmtr.py:132
+msgid "Expand navigation"
+msgstr ""
+
+#: taskmtr.py:140 taskmtr.py:205
+msgid "About"
+msgstr ""
+
+#: taskmtr.py:159
+msgid "Collecting…"
+msgstr ""
+
+#: taskmtr.py:177
+msgid "End task"
+msgstr ""
+
+#: taskmtr.py:185 pages.py:16
+msgid "Performance"
+msgstr ""
+
+#: taskmtr.py:218
+msgid "Linux task manager"
+msgstr ""
+
+#: taskmtr.py:219
+msgid "GNU GPL version 3 or later"
+msgstr ""
+
+#: taskmtr.py:223
+msgid "Credits and libraries"
+msgstr ""
+
+#: taskmtr.py:228
+msgid "Interface and graphics"
+msgstr ""
+
+#: taskmtr.py:231
+msgid "Icons from the current desktop theme"
+msgstr ""
+
+#: taskmtr.py:232
+msgid "Runtime and data collection"
+msgstr ""
+
+#: taskmtr.py:235
+msgid "Optional GPU tool — NVIDIA nvidia-smi"
+msgstr ""
+
+#: taskmtr.py:245 pages.py:450
+msgid "Loading…"
+msgstr ""
+
+#: taskmtr.py:259 taskmtr.py:561
+msgid "Collection failed"
+msgstr ""
+
+#: taskmtr.py:267
+msgid "Computer"
+msgstr ""
+
+#: taskmtr.py:271 pages.py:412 pages.py:419
+msgid "System"
+msgstr ""
+
+#: taskmtr.py:412
+msgid "Resume"
+msgstr ""
+
+#: taskmtr.py:412
+msgid "Pause"
+msgstr ""
+
+#: taskmtr.py:442
+#, python-brace-format
+msgid "Search {page}"
+msgstr ""
+
+#: taskmtr.py:467
+msgid "Close"
+msgstr ""
+
+#: taskmtr.py:469
+msgid "Use kernel only"
+msgstr ""
+
+#: taskmtr.py:480
+msgid "Task Meter reads kernel counters. For NVIDIA it can also query the proprietary driver tool on each refresh. Nothing will be downloaded."
+msgstr ""
+
+#: taskmtr.py:482
+msgid "Choose the data source."
+msgstr ""
+
+#: taskmtr.py:484
+msgid "nvidia-smi was not found. Review the driver terms in your distribution’s driver manager. Return to Settings after installation."
+msgstr ""
+
+#: taskmtr.py:485
+msgid "Use nvidia-smi?"
+msgstr ""
+
+#: taskmtr.py:503
+msgid "Send SIGTERM"
+msgstr ""
+
+#: taskmtr.py:505
+msgid "Unsaved data may be lost."
+msgstr ""
+
+#: taskmtr.py:507
+msgid "The process will stop immediately without saving data."
+msgstr ""
+
+#: taskmtr.py:509
+#, python-brace-format
+msgid "Send SIGTERM to {count} processes, including the selected process and its visible descendants?"
+msgstr ""
+
+#: taskmtr.py:510
+#, python-brace-format
+msgid "End {name} ({pid})?"
+msgstr ""
+
+#: taskmtr.py:649 monitor.py:145
+msgid "Disconnected"
+msgstr ""
+
+#: taskmtr.py:651
+msgid "Outside RC6"
+msgstr ""
+
+#: taskmtr.py:675 taskmtr.py:702 pages.py:120 pages.py:124 pages.py:127
+#: devices.py:217
+msgid "Network"
+msgstr ""
+
+#: taskmtr.py:678 pages.py:120 pages.py:124 pages.py:127 devices.py:215
+msgid "Disk"
+msgstr ""
+
+#: taskmtr.py:710
+msgid "Utilization"
+msgstr ""
+
+#: taskmtr.py:710
+msgid "Memory usage"
+msgstr ""
+
+#: taskmtr.py:710
+msgid "Disk transfer"
+msgstr ""
+
+#: taskmtr.py:710
+msgid "Network traffic"
+msgstr ""
+
+#: taskmtr.py:710
+msgid "GPU utilization"
+msgstr ""
+
+#: taskmtr.py:712
+msgid "Time outside RC6"
+msgstr ""
+
+#: taskmtr.py:714
+msgid "Read"
+msgstr ""
+
+#: taskmtr.py:714
+msgid "Write"
+msgstr ""
+
+#: taskmtr.py:714
+msgid "Receive"
+msgstr ""
+
+#: taskmtr.py:714
+msgid "Send"
+msgstr ""
+
+#: taskmtr.py:718
+msgid "Logical processor utilization"
+msgstr ""
+
+#: taskmtr.py:720
+msgid "Last 60 samples"
+msgstr ""
+
+#: taskmtr.py:731
+msgid "Time outside RC6 includes periods without graphics processing."
+msgstr ""
+
+#: pages.py:16 pages.py:126 monitor.py:117
+msgid "Processes"
+msgstr ""
+
+#: pages.py:16
+msgid "Startup apps"
+msgstr ""
+
+#: pages.py:17
+msgid "Users"
+msgstr ""
+
+#: pages.py:17
+msgid "Details"
+msgstr ""
+
+#: pages.py:17
+msgid "Services"
+msgstr ""
+
+#: pages.py:19 pages.py:21
+msgid "Running"
+msgstr ""
+
+#: pages.py:19
+msgid "Sleeping"
+msgstr ""
+
+#: pages.py:19
+msgid "I/O wait"
+msgstr ""
+
+#: pages.py:19 pages.py:21
+msgid "Stopped"
+msgstr ""
+
+#: pages.py:20
+msgid "Traced"
+msgstr ""
+
+#: pages.py:20
+msgid "Zombie"
+msgstr ""
+
+#: pages.py:20
+msgid "Idle"
+msgstr ""
+
+#: pages.py:21
+msgid "Failed"
+msgstr ""
+
+#: pages.py:22
+msgid "Exited"
+msgstr ""
+
+#: pages.py:22
+msgid "Waiting"
+msgstr ""
+
+#: pages.py:22 pages.py:23
+msgid "Starting"
+msgstr ""
+
+#: pages.py:23
+msgid "Active"
+msgstr ""
+
+#: pages.py:23
+msgid "Inactive"
+msgstr ""
+
+#: pages.py:24
+msgid "Stopping"
+msgstr ""
+
+#: pages.py:112
+msgid "Go to details"
+msgstr ""
+
+#: pages.py:113
+msgid "Start"
+msgstr ""
+
+#: pages.py:114
+msgid "Stop"
+msgstr ""
+
+#: pages.py:115
+msgid "Restart"
+msgstr ""
+
+#: pages.py:116
+msgid "Refresh"
+msgstr ""
+
+#: pages.py:119 pages.py:122 pages.py:129 pages.py:131
+msgid "Name"
+msgstr ""
+
+#: pages.py:119 pages.py:122 pages.py:129 pages.py:131 monitor.py:145
+msgid "Status"
+msgstr ""
+
+#: pages.py:121
+msgid "Disk reads + writes  •  Network shows visible TCP connections only  •  — means unavailable"
+msgstr ""
+
+#: pages.py:122 pages.py:126 pages.py:412 pages.py:419
+msgid "User"
+msgstr ""
+
+#: pages.py:123 monitor.py:118
+msgid "Threads"
+msgstr ""
+
+#: pages.py:124
+msgid "Executable"
+msgstr ""
+
+#: pages.py:125
+msgid "One row per PID. Scroll horizontally for I/O and executable paths."
+msgstr ""
+
+#: pages.py:126
+msgid "Sessions"
+msgstr ""
+
+#: pages.py:128
+msgid "Process owners, including service accounts. Session numbers come from logind."
+msgstr ""
+
+#: pages.py:129 pages.py:131
+msgid "Scope"
+msgstr ""
+
+#: pages.py:129
+msgid "Desktop file"
+msgstr ""
+
+#: pages.py:130
+msgid "Startup entries for this desktop. Changes apply to your account at the next sign-in."
+msgstr ""
+
+#: pages.py:132
+msgid "Description"
+msgstr ""
+
+#: pages.py:132
+msgid "User and system services. A shield marks actions that may require authorization."
+msgstr ""
+
+#: pages.py:148
+msgid "Apply and restart"
+msgstr ""
+
+#: pages.py:156
+msgid "Unable to apply language"
+msgstr ""
+
+#: pages.py:160
+#, python-brace-format
+msgid "Current language: {language}"
+msgstr ""
+
+#: pages.py:298
+msgid "Disable efficiency mode"
+msgstr ""
+
+#: pages.py:401
+msgid "Efficiency"
+msgstr ""
+
+#: pages.py:410
+msgid "Disabled"
+msgstr ""
+
+#: pages.py:410
+msgid "Unavailable"
+msgstr ""
+
+#: pages.py:410
+msgid "Enabled"
+msgstr ""
+
+#: pages.py:446
+msgid "Filtered selection. Click Details again to show all processes."
+msgstr ""
+
+#: pages.py:451
+#, python-brace-format
+msgid "Items: {count}"
+msgstr ""
+
+#: pages.py:491
+msgid "Operation timed out"
+msgstr ""
+
+#: pages.py:491
+msgid "Check the service status before trying again. The authorization request may have expired."
+msgstr ""
+
+#: pages.py:502
+msgid "Change startup for your account at the next sign-in?"
+msgstr ""
+
+#: pages.py:513
+msgid "This can interrupt applications in your session."
+msgstr ""
+
+#: pages.py:515
+msgid "This affects all users. System services may require authorization."
+msgstr ""
+
+#: desktop.py:59
+msgid "Protected service."
+msgstr ""
+
+#: desktop.py:125
+msgid "Entry changed. Refresh and try again."
+msgstr ""
+
+#: desktop.py:128
+msgid "Invalid startup entry"
+msgstr ""
+
+#: monitor.py:65
+msgid "Current frequency"
+msgstr ""
+
+#: monitor.py:70
+msgid "Time outside RC6. GPU load is unavailable."
+msgstr ""
+
+#: monitor.py:72
+msgid "DRM driver"
+msgstr ""
+
+#: monitor.py:85
+msgid "Check the driver and nvidia-smi."
+msgstr ""
+
+#: monitor.py:107 devices.py:198
+msgid "Processor"
+msgstr ""
+
+#: monitor.py:117
+msgid "Speed"
+msgstr ""
+
+#: monitor.py:119
+msgid "Up time"
+msgstr ""
+
+#: monitor.py:119
+msgid "Cores"
+msgstr ""
+
+#: monitor.py:120
+msgid "Reported cache"
+msgstr ""
+
+#: monitor.py:121
+msgid "In use"
+msgstr ""
+
+#: monitor.py:122
+msgid "Available"
+msgstr ""
+
+#: monitor.py:122
+msgid "Cached"
+msgstr ""
+
+#: monitor.py:123
+msgid "Swap in use"
+msgstr ""
+
+#: monitor.py:124
+msgid "Total swap"
+msgstr ""
+
+#: monitor.py:124
+msgid "Buffers"
+msgstr ""
+
+#: monitor.py:125
+msgid "Kernel slab"
+msgstr ""
+
+#: monitor.py:133
+msgid "Non-rotating"
+msgstr ""
+
+#: monitor.py:133
+msgid "Rotating"
+msgstr ""
+
+#: monitor.py:136
+msgid "Capacity"
+msgstr ""
+
+#: monitor.py:137
+msgid "Active time"
+msgstr ""
+
+#: monitor.py:138
+msgid "Type"
+msgstr ""
+
+#: monitor.py:138
+msgid "Device"
+msgstr ""
+
+#: monitor.py:139
+msgid "Logical sector"
+msgstr ""
+
+#: monitor.py:144
+msgid "Link"
+msgstr ""
+
+#: monitor.py:145
+msgid "Connected"
+msgstr ""
+
+#: monitor.py:146
+msgid "Interface"
+msgstr ""
+
+#: monitor.py:147
+msgid "Received"
+msgstr ""
+
+#: monitor.py:148
+msgid "Sent"
+msgstr ""
+
+#: monitor.py:156
+msgid "Frequency"
+msgstr ""
+
+#: monitor.py:156
+msgid "Maximum"
+msgstr ""
+
+#: monitor.py:160
+msgid "Driver"
+msgstr ""
+
+#: monitor.py:160
+msgid "PCI address"
+msgstr ""
+
+#: monitor.py:269
+msgid "Interface traffic"
+msgstr ""
+
+#: devices.py:190
+msgid "Operating system"
+msgstr ""
+
+#: devices.py:190
+msgid "Kernel"
+msgstr ""
+
+#: devices.py:197
+#, python-brace-format
+msgid "{size} usable"
+msgstr ""
