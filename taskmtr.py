@@ -72,7 +72,7 @@ def amount(value, io=False):
     return size(value)+'/s' if io else f'{value:.1f}%'
 
 
-VERSION = '0.1.0-beta.1'
+VERSION = '0.1.0'
 
 
 class Window(Gtk.Window, Pages, Controls, TaskTools):

@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.0-beta.1
+## 0.1.0
 
-First public beta candidate. The command and Debian package are both named `taskmtr`.
+First release. The command and Debian package are both named `taskmtr`.
 
 - Monitor processes, CPU, RAM, storage, network interfaces and supported GPUs.
 - Manage startup items, users, process details and systemd services.

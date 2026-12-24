@@ -27,12 +27,12 @@ I designed Task Meter for **XFCE**. XFCE on X11 remains the reference for usabil
 - View startup applications and user sessions. Choose the refresh interval, graph detail, theme and language.
 - Keep a small graph in compatible panels. X11 uses XEmbed. Wayland StatusNotifierItem support is experimental.
 
-## Install the beta on Debian-based Linux (amd64)
+## Install Task Meter on Debian-based Linux (amd64)
 
 From the directory containing the downloaded release package, run
 
 ```sh
-sudo apt install ./taskmtr_0.1.0~beta1_amd64.deb
+sudo apt install ./taskmtr_0.1.0_amd64.deb
 taskmtr
 ```
 

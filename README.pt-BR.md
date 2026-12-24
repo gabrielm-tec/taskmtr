@@ -1,6 +1,6 @@
 ![Task Meter](docs/banner.png)
 
-# Task Meter • versão experimental para XFCE 4
+# Task Meter • versão 0.1.0 para Linux
 
 Gerenciador de tarefas para Linux, com widgets nativos GTK 3, tema do sistema e lançador no menu Sistema. Projeto independente sem vínculo com o XFCE ou a Microsoft. A referência visual é a [organização do Gerenciador de Tarefas do Windows 11](https://blogs.windows.com/windows-insider/2022/02/16/announcing-windows-11-insider-preview-build-22557/). O programa usa os ícones instalados pelo sistema.
 
@@ -24,7 +24,7 @@ O código original do Task Meter é software livre. Você pode redistribuí-lo e
 
 ## Instalação
 
-No diretório do pacote, execute `sudo apt install ./taskmtr_0.1.0~beta1_amd64.deb`. Abra Task Meter pelo menu Sistema ou com `taskmtr`. O APT instala as dependências. Para remover, use `sudo apt remove taskmtr`. Se instalou uma cópia pessoal com install.sh, o atalho ~/.local/share/applications/taskmtr.desktop pode ter precedência. Use /usr/bin/taskmtr para abrir a edição do sistema.
+No diretório do pacote, execute `sudo apt install ./taskmtr_0.1.0_amd64.deb`. Abra Task Meter pelo menu Sistema ou com `taskmtr`. O APT instala as dependências. Para remover, use `sudo apt remove taskmtr`. Se instalou uma cópia pessoal com install.sh, o atalho ~/.local/share/applications/taskmtr.desktop pode ter precedência. Use /usr/bin/taskmtr para abrir a edição do sistema.
 
 Para gerar o pacote no Linux, execute `sh build-deb.sh` dentro da pasta taskmtr. Sem módulos nativos, o pacote usa os coletores e a renderização em Python. A faixa vermelha permanece visível em todas as páginas quando o UID efetivo é zero. Prefira iniciar como usuário comum.
 
@@ -82,7 +82,7 @@ O modo root é identificado no cabeçalho e não pede nova elevação. Uma inter
 
 ## Sobre o Task Meter
 
-A página **Sobre**, abaixo de Configurações, mostra o nome e modelo da máquina, sistema operacional, kernel, processador, memória, discos, GPU e interfaces identificadas. O painel do Task Meter vem primeiro, com nome, ícone, versão, descrição e licença. Expanda **Créditos e bibliotecas** para ver as atribuições na própria página. A versão de desenvolvimento é 0.1.0-beta.1. O aplicativo é distribuído sob a GNU GPL versão 3 ou posterior. A seção de créditos identifica os projetos usados. A versão exibida é definida em taskmtr.py.
+A página **Sobre**, abaixo de Configurações, mostra o nome e modelo da máquina, sistema operacional, kernel, processador, memória, discos, GPU e interfaces identificadas. O painel do Task Meter vem primeiro, com nome, ícone, versão, descrição e licença. Expanda **Créditos e bibliotecas** para ver as atribuições na própria página. A versão atual é 0.1.0. O aplicativo é distribuído sob a GNU GPL versão 3 ou posterior. A seção de créditos identifica os projetos usados. A versão exibida é definida em taskmtr.py.
 
 ## Identificação de hardware
 

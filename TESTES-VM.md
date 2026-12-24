@@ -5,8 +5,8 @@ Use sessões gráficas locais abertas pelo console da VM. RDP pode selecionar ou
 | VM | Recursos sugeridos | Cobertura prioritária |
 |---|---|---|
 | Debian 13 XFCE, X11 | 2 vCPU, 2 GiB | Pacote DEB, XEmbed, máquinas simples |
-| Kubuntu 26.04 LTS Plasma, Wayland | 2 vCPU, 4 GiB | StatusNotifierItem, Breeze, escala fracionária |
-| Fedora Workstation GNOME, Wayland | 2 vCPU, 4 GiB | Execução pelo código-fonte, ausência de bandeja, SELinux padrão |
+| Kubuntu 26.10 Plasma, Wayland | 2 vCPU, 4 GiB | StatusNotifierItem, Breeze, escala fracionária |
+| Fedora Workstation 45 GNOME, Wayland | 2 vCPU, 4 GiB | Execução pelo código-fonte, ausência de bandeja, SELinux padrão |
 
 ## Preparação
 
@@ -18,7 +18,7 @@ printf '%s / %s\n' "$XDG_CURRENT_DESKTOP" "$XDG_SESSION_TYPE"
 python3 --version
 ```
 
-Em Debian e Kubuntu amd64, teste o instalador em uma VM limpa com `sudo apt install ./taskmtr_0.1.0~beta1_amd64.deb` e abra `taskmtr` pelo menu ou terminal. No Fedora, instale `sudo dnf install python3-gobject python3-cairo gtk3 iproute` e execute `python3 taskmtr.py` na pasta extraída do ZIP de fontes. O modo fonte puro não instala o auxiliar de processos e não usa os módulos nativos. Registre essa diferença nos resultados. Não converta o DEB em RPM para validar a integração administrativa.
+Em Debian e Kubuntu amd64, teste o instalador em uma VM limpa com `sudo apt install ./taskmtr_0.1.0_amd64.deb` e abra `taskmtr` pelo menu ou terminal. No Fedora, instale `sudo dnf install python3-gobject python3-cairo gtk3 iproute` e execute `python3 taskmtr.py` na pasta extraída do ZIP de fontes. O modo fonte puro não instala o auxiliar de processos e não usa os módulos nativos. Registre essa diferença nos resultados. Não converta o DEB em RPM para validar a integração administrativa.
 
 ## Critérios de aceitação
 
