@@ -2,7 +2,7 @@
 
 # Task Meter • versão experimental para XFCE 4
 
-Gerenciador de tarefas para Linux em português brasileiro e inglês americano, com widgets nativos GTK 3, tema do sistema e lançador no menu Sistema. Projeto independente, sem vínculo com o XFCE ou a Microsoft. A referência visual é a [organização do Gerenciador de Tarefas do Windows 11](https://blogs.windows.com/windows-insider/2022/02/16/announcing-windows-11-insider-preview-build-22557/). O programa usa os ícones instalados pelo sistema.
+Gerenciador de tarefas para Linux, com widgets nativos GTK 3, tema do sistema e lançador no menu Sistema. Projeto independente sem vínculo com o XFCE ou a Microsoft. A referência visual é a [organização do Gerenciador de Tarefas do Windows 11](https://blogs.windows.com/windows-insider/2022/02/16/announcing-windows-11-insider-preview-build-22557/). O programa usa os ícones instalados pelo sistema.
 
 [English](README.md) · [Guia de testes](TESTES-VM.md) · [Traduções](TRANSLATING.md)
 
@@ -12,17 +12,17 @@ Senti falta de um gerenciador de tarefas completo e leve o suficiente para usar 
 
 ## Ambientes gráficos e próximos passos
 
-Pensei o Task Meter para o **XFCE**. O XFCE em X11 continua sendo a referência para a interface e o consumo de recursos. A meta é que o aplicativo rode em qualquer distribuição Linux, independentemente do ambiente gráfico.
+O Task Meter é pensado para o ambiente gráfico **XFCE**. O XFCE em X11 continua sendo a referência para a interface e o consumo de recursos. A meta é que o aplicativo rode em qualquer distribuição Linux, independentemente do ambiente gráfico.
 
-- **Já testado** — XFCE em X11 e a interface GTK em Wayland com Weston. O teste da bandeja em Wayland usou um painel simulado.
-- **Próximos testes** — Validar o KDE Plasma no Kubuntu e o GNOME no Fedora Workstation em sessões Wayland nativas. Conferir escala, temas, atalhos, autorização e restauração da janela com e sem bandeja.
-- **Acompanhamento** — Comparar o uso de CPU e memória com o XFCE e documentar particularidades e limitações de cada distribuição.
+- **Já testado**: XFCE em X11 e a interface GTK em Wayland com Weston. O teste da bandeja em Wayland usou um painel simulado.
+- **Próximos passos**: Validar o funcionamento em ambientes gráficos KDE Plasma e GNOME em sessões Wayland nativas. Conferir escala, temas, atalhos, autorização e restauração da janela com e sem bandeja.
+- **Acompanhamento**: Comparar o uso de CPU e memória com o XFCE e documentar particularidades e limitações de cada distribuição.
 
 ## Licença
 
 O código original do Task Meter é software livre. Você pode redistribuí-lo e modificá-lo sob os termos da GNU General Public License publicada pela Free Software Foundation, versão 3 ou, a seu critério, qualquer versão posterior (SPDX `GPL-3.0-or-later`). O programa é distribuído sem garantia. Consulte [LICENSE](LICENSE). Componentes externos mantêm suas licenças. Os avisos da biblioteca padrão do Rust estão em [RUST-NOTICES.txt](RUST-NOTICES.txt).
 
-## Instalação completa no Mint com arquitetura amd64
+## Instalação
 
 No diretório do pacote, execute `sudo apt install ./taskmtr_0.1.0~beta1_amd64.deb`. Abra Task Meter pelo menu Sistema ou com `taskmtr`. O APT instala as dependências. Para remover, use `sudo apt remove taskmtr`. Se instalou uma cópia pessoal com install.sh, o atalho ~/.local/share/applications/taskmtr.desktop pode ter precedência. Use /usr/bin/taskmtr para abrir a edição do sistema.
 
