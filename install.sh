@@ -35,6 +35,15 @@ if [ -f _taskmtr_gtk.abi3.so ]; then
 else
     rm -f "$dest/_taskmtr_gtk.abi3.so"
 fi
+icons="$HOME/.local/share/icons/hicolor"
+install -Dm644 icons/taskmtr.svg "$icons/scalable/apps/taskmtr.svg"
+install -Dm644 icons/taskmtr-symbolic.svg "$icons/symbolic/apps/taskmtr-symbolic.svg"
+install -Dm644 icons/taskmtr.svg "$dest/icons/taskmtr.svg"
+for size in 16 22 24 32 48 64 128 256 512; do
+    install -Dm644 "icons/$size/taskmtr.png" "$icons/${size}x${size}/apps/taskmtr.png"
+done
+install -Dm644 docs/banner.png "$dest/docs/banner.png"
+install -Dm644 docs/settings.png "$dest/docs/settings.png"
 for catalog in locale/*/LC_MESSAGES/taskmtr.mo; do
     [ -f "$catalog" ] || continue
     install -D -m 644 "$catalog" "$dest/$catalog"
@@ -46,7 +55,7 @@ Name=Task Meter
 GenericName=Task Manager
 GenericName[pt_BR]=Gerenciador de tarefas
 Exec=/usr/bin/python3 "$dest/taskmtr.py"
-Icon=utilities-system-monitor
+Icon=taskmtr
 Categories=System;Monitor;
 Terminal=false
 EOF

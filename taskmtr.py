@@ -32,7 +32,7 @@ def truncate(widget):
 
 
 def icon(name,size=19):
-    if not Gtk.IconTheme.get_default().has_icon(name):
+    if name != 'taskmtr' and not Gtk.IconTheme.get_default().has_icon(name):
         alternative={'system-run-symbolic':'system-run','system-users-symbolic':'system-users',
                      'view-grid-symbolic':'view-grid','preferences-system-symbolic':'preferences-system',
                      'emblem-system-symbolic':'preferences-other'}
@@ -78,7 +78,13 @@ VERSION = '0.1.0-beta.1'
 class Window(Gtk.Window, Pages, Controls, TaskTools):
     def __init__(self):
         super().__init__(title=tr('Task Meter — Task Manager'))
-        self.set_icon_name('utilities-system-monitor')
+        # A source checkout or per-user install also carries its own app icon.
+        icons=Path(__file__).resolve().parent/'icons'
+        if icons.is_dir():
+            theme=Gtk.IconTheme.get_default()
+            if str(icons) not in theme.get_search_path():
+                theme.prepend_search_path(str(icons))
+        self.set_icon_name('taskmtr')
         self.set_position(Gtk.WindowPosition.CENTER)
         self.connect('destroy',lambda *_: Gtk.main_quit())
         self.monitor = Monitor()
@@ -105,7 +111,7 @@ class Window(Gtk.Window, Pages, Controls, TaskTools):
         title.set_title('Task Meter')
         self.set_titlebar(title)
         title.set_decoration_layout(':minimize,maximize,close')
-        title.pack_start(icon('utilities-system-monitor',22))
+        title.pack_start(icon('taskmtr',22))
         title.pack_start(styled(label('Task Meter'),'brand'))
         self.query = Gtk.SearchEntry(placeholder_text=tr('Search by name, user or PID'))
         self.query.set_size_request(340,-1)
@@ -207,7 +213,7 @@ class Window(Gtk.Window, Pages, Controls, TaskTools):
             area.add(outer)
             app=styled(box(True,12),'preferences')
             banner=box(False,18)
-            banner.add(icon('utilities-system-monitor',64))
+            banner.add(icon('taskmtr',64))
             intro=box(True,4)
             title=box(False,12)
             title.add(styled(label('Task Meter'),'hero'))

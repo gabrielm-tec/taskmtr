@@ -177,7 +177,7 @@ class TaskTools:
         if '--smoke' in sys.argv:
             return
         if 'X11' in type(self.get_display()).__name__:
-            self.tray=Gtk.StatusIcon.new_from_icon_name('utilities-system-monitor')
+            self.tray=Gtk.StatusIcon.new_from_icon_name('taskmtr')
             self.tray.set_title('Task Meter')
             self.tray.set_tooltip_text('Task Meter')
             self.tray.connect('activate',self.tray_toggle)

@@ -9,6 +9,15 @@ chmod 755 "$root"
 app="$root/usr/lib/taskmtr"
 mkdir -p "$app" "$root/DEBIAN" "$root/usr/bin"
 install -m644 integration.py indicator.py monitor.py devices.py taskmtr.py pages.py desktop.py languages.py controls.py preferences.py taskops.py process_ops.py task_ui.py activity.py tcp_linux.py native.py "$app/"
+icons="$root/usr/share/icons/hicolor"
+install -Dm644 icons/taskmtr.svg "$icons/scalable/apps/taskmtr.svg"
+install -Dm644 icons/taskmtr-symbolic.svg "$icons/symbolic/apps/taskmtr-symbolic.svg"
+install -Dm644 icons/taskmtr.svg "$app/icons/taskmtr.svg"
+for size in 16 22 24 32 48 64 128 256 512; do
+    install -Dm644 "icons/$size/taskmtr.png" "$icons/${size}x${size}/apps/taskmtr.png"
+done
+install -Dm644 docs/banner.png "$root/usr/share/doc/taskmtr/docs/banner.png"
+install -Dm644 docs/settings.png "$root/usr/share/doc/taskmtr/docs/settings.png"
 for f in locale/*/LC_MESSAGES/taskmtr.mo; do
     [ -f "$f" ] && install -Dm644 "$f" "$app/$f"
 done
@@ -49,7 +58,7 @@ Name=Task Meter
 GenericName=Task Manager
 GenericName[pt_BR]=Gerenciador de tarefas
 Exec=/usr/bin/taskmtr
-Icon=utilities-system-monitor
+Icon=taskmtr
 Categories=System;Monitor;
 Terminal=false
 EOF

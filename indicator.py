@@ -23,7 +23,7 @@ class Indicator:
         self.ready = self.host = False
         self.generation = 0
         self.data = dict(Category='SystemServices', Id='taskmtr', Title='Task Meter',
-                         Status='Active', IconName='utilities-system-monitor',
+                         Status='Active', IconName='taskmtr',
                          IconPixmap=[], ToolTip=('',[],'Task Meter',''), ItemIsMenu=False,
                          Menu='/NO_DBUSMENU', WindowId=0, AttentionIconName='', OverlayIconName='')
 

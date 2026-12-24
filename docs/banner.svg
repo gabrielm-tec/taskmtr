@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title">
+  <title id="title">Task Meter â€” Lightweight task manager for Linux</title>
+  <defs>
+    <linearGradient id="blue" x2="0" y2="1">
+    <stop stop-color="#00a9fa"/>
+    <stop offset=".43" stop-color="#0053f1"/>
+    <stop offset="1" stop-color="#0019cf"/>
+  </linearGradient>
+    <linearGradient id="night"><stop stop-color="#031038"/><stop offset="1" stop-color="#001638"/></linearGradient>
+    <linearGradient id="shade"><stop stop-color="#011439"/><stop offset="1" stop-color="#011439" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#00d5ff" stop-opacity=".72"/><stop offset="1" stop-color="#0063ee" stop-opacity=".03"/></linearGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#night)"/>
+  <path d="M810 0V420 M853 0V420 M896 0V420 M939 0V420 M982 0V420 M1025 0V420 M1068 0V420 M1111 0V420 M1154 0V420 M1197 0V420 M1240 0V420 M1283 0V420 M1326 0V420 M1369 0V420 M1412 0V420 M1455 0V420 M1498 0V420 M1541 0V420 M1584 0V420 M800 16H1600 M800 59H1600 M800 102H1600 M800 145H1600 M800 188H1600 M800 231H1600 M800 274H1600 M800 317H1600 M800 360H1600 M800 403H1600" stroke="#036bb2" opacity=".47"/>
+  <path d="M810 369 875 355 919 337 953 346 985 324 1028 320 1070 282 1092 300 1134 288 1176 208 1215 259 1241 238 1280 283 1325 279 1350 247 1380 261 1412 223 1442 185 1470 203 1500 203 1544 127 1565 148 1615 56 V420H810Z" fill="url(#fill)"/>
+  <path d="M810 369 875 355 919 337 953 346 985 324 1028 320 1070 282 1092 300 1134 288 1176 208 1215 259 1241 238 1280 283 1325 279 1350 247 1380 261 1412 223 1442 185 1470 203 1500 203 1544 127 1565 148 1615 56" fill="none" stroke="#00f5fa" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="800" width="365" height="420" fill="url(#shade)"/>
+  <g transform="translate(62 98) scale(3.5)">
+    <rect width="64" height="64" rx="15" fill="url(#blue)"/>
+  <g fill="white">
+    <rect x="11" y="12" width="42" height="8" rx="2.4"/>
+    <rect x="14" y="33" width="9" height="19" rx="2.3"/>
+    <rect x="27.5" y="22.5" width="9" height="29.5" rx="2.3"/>
+    <rect x="41" y="30" width="9" height="22" rx="2.3" fill="#00f5fa"/>
+  </g>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="334" y="218" font-weight="bold" font-size="106" letter-spacing="-5" fill="#fff">Task Meter</text>
+    <text x="340" y="282" font-size="33" letter-spacing="-.6" font-weight="bold" fill="#8df6ff">Lightweight task manager for Linux</text>
+  </g>
+</svg>

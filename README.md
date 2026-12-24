@@ -1,3 +1,5 @@
+![Task Meter](docs/banner.png)
+
 # Task Meter
 
 **taskmtr** is a lightweight Linux task manager built with GTK 3. XFCE on X11 is the reference desktop. This is an independent project, unaffiliated with XFCE or Microsoft.
@@ -66,4 +68,3 @@ The source-only GUI does not install privileged helpers. No NVIDIA driver or too
 ## License and credits
 
 Original code is released under [GPL-3.0-or-later](LICENSE). GTK, GLib, PyGObject, Cairo, Pango, Python, Rust and other dependencies retain their respective licenses. See the [component credits](README.pt-BR.md) and [Rust notices](RUST-NOTICES.txt).
-

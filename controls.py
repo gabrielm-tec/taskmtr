@@ -200,11 +200,11 @@ class Controls:
         switch('grouped',line('view-list-symbolic',tr('Group processes by app')))
         switch('heat',line('applications-graphics-symbolic',tr('Highlight resource usage')))
         section(tr('Performance graphs'))
-        switch('charts',line('utilities-system-monitor',tr('Main graph')))
+        switch('charts',line('utilities-system-monitor-symbolic',tr('Main graph')))
         switch('minis',line('view-list-symbolic',tr('Small graphs in the resource list'),
                           tr('Showing small graphs uses more CPU.')))
         section(tr('Notification area'))
-        switch('tray',line('utilities-system-monitor',tr('Tray graph'),tr('Blue bars show CPU history. The orange line shows memory usage.')))
+        switch('tray',line('utilities-system-monitor-symbolic',tr('Tray graph'),tr('Blue bars show CPU history. The orange line shows memory usage.')))
         switch('hide_tray',line('window-minimize-symbolic',tr('Hide from taskbar when minimized'),
                                tr('Only available when the tray icon is connected.')))
         section(tr('Hardware'))

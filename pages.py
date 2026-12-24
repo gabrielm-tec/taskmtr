@@ -374,7 +374,7 @@ class Pages:
                         continue
                 key=(name,exe,uid,pid==self_pid)
                 if pid==self_pid:
-                    self.identities[key]=('Task Meter','utilities-system-monitor')
+                    self.identities[key]=('Task Meter','taskmtr')
                 if key not in self.identities:
                     self.identities[key]=icon_for(name,exe,uid,self.apps)
                 app,icon=self.identities[key]

@@ -21,11 +21,14 @@ Name=Task Meter
 GenericName=Task Manager
 GenericName[pt_BR]=Gerenciador de tarefas
 Exec=taskmtr
-Icon=utilities-system-monitor
+Icon=taskmtr
 Terminal=false
 NoDisplay=true
 X-TaskMeter-Override=true
 """
+
+
+OWN_LAUNCHERS=(DESKTOP, DESKTOP.replace('Icon=taskmtr','Icon=utilities-system-monitor'))
 
 
 def toggle_launcher(enable):
@@ -33,7 +36,7 @@ def toggle_launcher(enable):
         LAUNCHER.parent.mkdir(parents=True,exist_ok=True)
         with LAUNCHER.open('x',encoding='utf8') as f:
             f.write(DESKTOP)
-    elif not LAUNCHER.is_symlink() and LAUNCHER.read_text('utf8')==DESKTOP:
+    elif not LAUNCHER.is_symlink() and LAUNCHER.read_text('utf8') in OWN_LAUNCHERS:
         LAUNCHER.unlink()
     else:
         raise ValueError(tr('This launcher was customized. No changes made.'))
@@ -175,11 +178,11 @@ def add_settings(window,section,line):
     def confirm(message):
         return window.dialog(tr('Desktop integration'),message,tr('Apply'))
     if any((Path(folder)/'applications'/ENTRY).is_file() for folder in GLib.get_system_data_dirs()):
-        frame=line('utilities-system-monitor',tr('Default task manager'),
+        frame=line('taskmtr',tr('Default task manager'),
             tr('Redirect the XFCE task manager launcher for this account. Direct commands and shortcuts are separate.'))
         def ours():
             try:
-                return not LAUNCHER.is_symlink() and LAUNCHER.read_text('utf8')==DESKTOP
+                return not LAUNCHER.is_symlink() and LAUNCHER.read_text('utf8') in OWN_LAUNCHERS
             except (OSError,UnicodeError):
                 return False
         def toggle():

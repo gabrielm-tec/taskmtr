@@ -1,3 +1,5 @@
+![Task Meter](docs/banner.png)
+
 # Task Meter • versão experimental para XFCE 4
 
 Gerenciador de tarefas para Linux em português brasileiro e inglês americano, com widgets nativos GTK 3, tema do sistema e lançador no menu Sistema. Projeto independente, sem vínculo com o XFCE ou a Microsoft. A referência visual é a [organização do Gerenciador de Tarefas do Windows 11](https://blogs.windows.com/windows-insider/2022/02/16/announcing-windows-11-insider-preview-build-22557/). O programa usa os ícones instalados pelo sistema.
