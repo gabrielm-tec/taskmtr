@@ -76,4 +76,3 @@ python3 -IB -c 'import sys;sys.path.insert(0,".");import _taskmtr, _taskmtr_gtk'
 %{_datadir}/icons/hicolor/*/apps/taskmtr*.svg
 %{_datadir}/polkit-1/actions/org.taskmtr.process.policy
 %{_docdir}/taskmtr
-

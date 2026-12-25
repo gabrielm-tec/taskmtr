@@ -14,8 +14,9 @@ I missed having a task manager that combined detailed system monitoring and proc
 
 I designed Task Meter for **XFCE**. XFCE on X11 remains the reference for usability and resource use. The goal is to run on any Linux distribution, regardless of desktop environment.
 
-- **Tested** — XFCE on X11 and the GTK Wayland backend under Weston. The Wayland tray was tested with a simulated panel.
-- **Next** — Test KDE Plasma on Kubuntu and GNOME on Fedora Workstation in native Wayland sessions. Check scaling, themes, shortcuts, authorization and window recovery with and without a tray.
+- **Tested** — Mint 27 XFCE (X11), Kubuntu 26.10 Plasma and Fedora 45 GNOME (Wayland). XFCE remains the reference desktop.
+- **Wayland** — With a StatusNotifier host and hiding enabled, use the title bar minimize button or tray icon. Desktop shortcuts may minimize normally. GNOME needs a compatible extension to display an indicator. If the panel disappears, Task Meter restores its hidden window.
+- **Next** — Test fractional scaling, themes and more Wayland compositors.
 - **Ongoing** — Compare CPU and memory use against XFCE and document distribution-specific setup and limitations.
 
 ![Task Meter desktop integration settings in Brazilian Portuguese](docs/settings.png)
@@ -37,6 +38,12 @@ taskmtr
 ```
 
 Start Task Meter as a regular user. The package includes a separate Polkit helper for supported process actions. System service authorization is handled by systemd.
+
+## Fedora 45 (x86_64)
+
+Run `sudo dnf install ./taskmtr-0.1.1-1.fc45.x86_64.rpm` from the download directory. Launch `taskmtr` as a regular user. Use `sudo dnf remove taskmtr` to uninstall.
+
+Development packages are available under Actions → Linux checks → Artifacts. Use Releases for stable builds.
 
 ## Desktop integration
 

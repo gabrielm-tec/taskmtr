@@ -127,6 +127,13 @@ def run(w):
     print('Columns OK')
     w.navigate('performance')
     yield 300
+    # A Wayland frame may arrive after navigation, especially on a VM.
+    for _ in range(50):
+        w.check_resize()
+        if w.listing.get_row_at_y(35) is not None:
+            break
+        yield 100
+    assert w.listing.get_row_at_y(35) is not None, 'No performance row at click location'
     for widget in (w.graph,w.listing):
         w.active_popup=None
         x,y=widget.translate_coordinates(w,30,35)

@@ -34,13 +34,17 @@ if __name__ == '__main__':
         assert (width,height,len(pixels))==(32,32,4096)
         assert 'CPU' in props['ToolTip'][3]
         print('Graph and tooltip OK')
-        w.hidden_by_tray=True
-        w.hide()
+        w.controls['hide_tray'].set_active(True)
+        assert w.tray_minimize.get_visible()
+        w.tray_minimize.clicked()
+        assert w.hidden_by_tray and not w.get_visible()
         Gio.bus_unown_name(owner)
         GLib.timeout_add(400,restored)
     def restored():
         assert not w.tray.is_embedded() and w.get_visible()
         assert not w.controls['hide_tray'].get_sensitive()
+        assert not w.tray_minimize.get_visible()
+        assert 'minimize' in w.get_titlebar().get_decoration_layout()
         print('Panel loss OK')
         Gtk.main_quit()
     def read():

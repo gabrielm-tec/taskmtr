@@ -14,8 +14,9 @@ Senti falta de um gerenciador de tarefas completo e leve o suficiente para usar 
 
 O Task Meter é pensado para o ambiente gráfico **XFCE**. O XFCE em X11 continua sendo a referência para a interface e o consumo de recursos. A meta é que o aplicativo rode em qualquer distribuição Linux, independentemente do ambiente gráfico.
 
-- **Já testado**: XFCE em X11 e a interface GTK em Wayland com Weston. O teste da bandeja em Wayland usou um painel simulado.
-- **Próximos passos**: Validar o funcionamento em ambientes gráficos KDE Plasma e GNOME em sessões Wayland nativas. Conferir escala, temas, atalhos, autorização e restauração da janela com e sem bandeja.
+- **Ambientes testados** — Mint 27 XFCE (X11), Kubuntu 26.10 Plasma e Fedora 45 GNOME (Wayland). O XFCE continua como referência.
+- **Wayland** — Com painel compatível com StatusNotifier e a opção de ocultar ativada, use o botão de minimizar da janela ou o ícone da bandeja. Atalhos do ambiente podem minimizar normalmente. No GNOME, o ícone depende de uma extensão compatível. Se o painel desaparecer, a janela oculta volta a aparecer.
+- **Próximos testes** — Escala fracionária, temas e outros compositores Wayland.
 - **Acompanhamento**: Comparar o uso de CPU e memória com o XFCE e documentar particularidades e limitações de cada distribuição.
 
 ## Licença
@@ -23,6 +24,12 @@ O Task Meter é pensado para o ambiente gráfico **XFCE**. O XFCE em X11 continu
 O código original do Task Meter é software livre. Você pode redistribuí-lo e modificá-lo sob os termos da GNU General Public License publicada pela Free Software Foundation, versão 3 ou, a seu critério, qualquer versão posterior (SPDX `GPL-3.0-or-later`). O programa é distribuído sem garantia. Consulte [LICENSE](LICENSE). Componentes externos mantêm suas licenças. Os avisos da biblioteca padrão do Rust estão em [RUST-NOTICES.txt](RUST-NOTICES.txt).
 
 ## Instalação
+
+No Fedora 45 x86_64, execute `sudo dnf install ./taskmtr-0.1.1-1.fc45.x86_64.rpm` e abra `taskmtr` como usuário comum. Para remover, use `sudo dnf remove taskmtr`.
+
+Os pacotes de desenvolvimento ficam em Actions → Linux checks → Artifacts. As versões estáveis ficam em Releases.
+
+### Debian e derivados
 
 No diretório do pacote, execute `sudo apt install ./taskmtr_0.1.1_amd64.deb`. Abra Task Meter pelo menu Sistema ou com `taskmtr`. O APT instala as dependências. Para remover, use `sudo apt remove taskmtr`. Se instalou uma cópia pessoal com install.sh, o atalho ~/.local/share/applications/taskmtr.desktop pode ter precedência. Use /usr/bin/taskmtr para abrir a edição do sistema.
 
@@ -192,7 +199,7 @@ O teste usa configurações temporárias e imprime JSON. Cada execução mede pr
 
 Os quatro últimos comandos exigem uma sessão gráfica. O quinto executa um processo de teste descartável com duas threads, testa escalonamento, afinidade, nice, gráficos e a bandeja quando conectada. O quarto testa temas, preferências, colunas e menus com cliques simulados em uma configuração temporária. O terceiro testa seleção, gráficos, busca, ordenação, pausa e retomada. O segundo faz um teste rápido. Abre a janela, coleta duas amostras, muda para Desempenho e fecha. Retorno 2 indica tempo excedido. Em CI Linux, use xvfb-run -a antes do comando com o pacote xvfb e xauth instalados. Teste manualmente tema claro e escuro, redimensionamento, gráficos, pausa e seleção de processos. Para testar encerramento, inicie um processo descartável com `sleep 300 & echo $!` e pesquise o PID exibido. Compare CPU e memória com top e free, observando intervalos e normalização. Confira a GPU com ferramentas do fabricante.
 
-Validação em Linux Mint 27 com XFCE 4.20, GTK 3.24 e Intel HD 5500 via X11/RDP. Coleta real e testes gráficos executados no XFCE, incluindo restauração pela bandeja. Ações de processo testadas com processos descartáveis. Interface testada também em Weston com backend Wayland do GTK. O teste de bandeja Wayland simula o painel em um barramento privado. Plasma, GNOME e drivers AMD e NVIDIA ainda precisam de validação real.
+Validação em Linux Mint 27 com XFCE 4.20, GTK 3.24 e Intel HD 5500 via X11/RDP. Coleta real e testes gráficos executados no XFCE, incluindo restauração pela bandeja. Ações de processo testadas com processos descartáveis. Interface testada também em Weston com backend Wayland do GTK. O teste de bandeja Wayland simula o painel em um barramento privado. O Plasma foi testado com painel real e o GNOME sem extensão de bandeja. Os drivers AMD e NVIDIA ainda precisam de validação real.
 
 Em uma sessão Wayland com dbus-run-session, teste a conexão da bandeja e a recuperação da janela com
 
