@@ -10,6 +10,32 @@
 
 I missed having a task manager that combined detailed system monitoring and process controls while staying light enough for an older laptop. I wanted to be able to spot a busy process, check a graph and adjust its priority in the same window. If you're moving to Linux from Windows, the layout and optional Ctrl+Shift+Esc shortcut should feel familiar.
 
+## Take a tour
+
+In **Processes**, click CPU or Memory to sort the list. Expand a group to find the process using the most resources.
+
+![Grouped processes with CPU and memory usage in the light theme](docs/processes-en_US.png)
+
+<details>
+<summary>Performance · compare CPU, memory, disk and network activity</summary>
+
+Select a resource to inspect its last 60 samples. Optional sidebar graphs are off by default to save CPU time.
+
+![CPU history and sidebar graphs in the dark theme](docs/performance-en_US.png)
+
+</details>
+
+<details>
+<summary>Services · find a systemd unit</summary>
+
+Search for `network` to find networking services. Check the state and scope before starting, stopping or restarting a unit. The system may request authorization through Polkit.
+
+![User and system services filtered by the word network](docs/services-en_US.png)
+
+</details>
+
+*Captured in Task Meter 0.1.1 on Kubuntu with KDE Plasma and Wayland.*
+
 ## Desktop support and roadmap
 
 I designed Task Meter for **XFCE**. XFCE on X11 remains the reference for usability and resource use. The goal is to run on any Linux distribution, regardless of desktop environment.

@@ -10,6 +10,32 @@ Gerenciador de tarefas para Linux, com widgets nativos GTK 3, tema do sistema e 
 
 Senti falta de um gerenciador de tarefas completo e leve o suficiente para usar até em um notebook antigo. Queria identificar um processo que estivesse consumindo muita CPU, conferir o gráfico e ajustar a prioridade sem sair da janela. Para quem está chegando ao Linux vindo do Windows, a disposição das abas e o atalho opcional Ctrl+Shift+Esc ajudam a encontrar essas funções logo de cara.
 
+## Conheça o Task Meter
+
+Na aba **Processos**, clique no cabeçalho de CPU ou Memória para ordenar a lista. Expanda um grupo para identificar qual processo está consumindo recursos.
+
+![Processos agrupados e consumo de CPU e memória no tema claro](docs/processes-pt_BR.png)
+
+<details>
+<summary>Desempenho · comparar CPU, memória, disco e rede</summary>
+
+Selecione um recurso para ver as últimas 60 amostras. Os minigráficos laterais são opcionais e vêm desativados para economizar CPU.
+
+![Gráfico de CPU e minigráficos laterais no tema escuro](docs/performance-pt_BR.png)
+
+</details>
+
+<details>
+<summary>Serviços · localizar uma unidade do systemd</summary>
+
+Pesquise por `network` para ver serviços relacionados à rede. Confira o estado e o escopo antes de iniciar, parar ou reiniciar uma unidade. O sistema pode pedir autorização pelo Polkit.
+
+![Serviços de usuário e do sistema filtrados pela palavra network](docs/services-pt_BR.png)
+
+</details>
+
+*Capturas da versão 0.1.1 no Kubuntu com KDE Plasma e Wayland.*
+
 ## Ambientes gráficos e próximos passos
 
 O Task Meter é pensado para o ambiente gráfico **XFCE**. O XFCE em X11 continua sendo a referência para a interface e o consumo de recursos. A meta é que o aplicativo rode em qualquer distribuição Linux, independentemente do ambiente gráfico.
