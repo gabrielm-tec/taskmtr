@@ -1,9 +1,10 @@
 # Changelog
 
-## 0.1.1 (unreleased)
+## 0.1.1
 
 - Hide and restore from the Wayland indicator and GTK title bar when a tray host is available.
 - Build native DEB and Fedora RPM packages in GitHub Actions.
+- Add English and Brazilian Portuguese screenshot tours of Processes, Performance and Services.
 
 ## 0.1.0
 
