@@ -32,7 +32,7 @@ I designed Task Meter for **XFCE**. XFCE on X11 remains the reference for usabil
 From the directory containing the downloaded release package, run
 
 ```sh
-sudo apt install ./taskmtr_0.1.0_amd64.deb
+sudo apt install ./taskmtr_0.1.1_amd64.deb
 taskmtr
 ```
 

@@ -29,3 +29,36 @@ jobs:
           sh build-deb.sh
           dpkg-deb --info ./taskmtr_*.deb
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: taskmtr-deb-amd64
+          path: taskmtr_*_amd64.deb
+          if-no-files-found: error
+
+  fedora:
+    runs-on: ubuntu-24.04
+    container: fedora:45
+    steps:
+      - name: Install Fedora build tools
+        run: dnf -y install git tar gzip rpm-build rust gcc python3-devel gtk3-devel pkgconf-pkg-config gettext
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build native RPM from tracked sources
+        run: |
+          set -eu
+          version=$(awk '/^Version:/ {print $2}' taskmtr.spec)
+          top="$PWD/rpmbuild"
+          mkdir -p "$top/SOURCES"
+          git -c safe.directory="$PWD" archive --prefix="taskmtr-$version/" -o "$top/SOURCES/taskmtr-$version.tar.gz" HEAD
+          rpmbuild --define "_topdir $top" -bb taskmtr.spec
+          rpm -qp --requires "$top"/RPMS/x86_64/taskmtr-*.rpm
+          dnf -y install "$top"/RPMS/x86_64/taskmtr-*.rpm
+          rpm -V taskmtr
+          grep -Fx '#!/usr/bin/python3 -IB' /usr/bin/taskmtr
+          python3 -IB -c 'import sys; sys.path.insert(0,"/usr/lib/taskmtr"); import _taskmtr, _taskmtr_gtk'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: taskmtr-rpm-fedora45-x86_64
+          path: rpmbuild/RPMS/x86_64/taskmtr-*.rpm
+          if-no-files-found: error

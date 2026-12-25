@@ -89,7 +89,7 @@ class Controls:
         self.prefs[key]=value
         if key=='theme':
             self.apply_theme()
-        elif key=='tray':
+        elif key in ('tray','hide_tray'):
             self.tray_refresh()
         elif key=='top':
             self.set_keep_above(value)

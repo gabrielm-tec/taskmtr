@@ -54,14 +54,41 @@ def test(w):
         assert w.active_popup.get_visible()
         w.active_popup.popdown()
         w.controls['hide_tray'].set_active(True)
-        w.iconify()
+        def activate():
+            if isinstance(w.tray,Gtk.StatusIcon):
+                w.tray_toggle()
+            else:
+                from indicator import PATH, ITEM
+                import subprocess
+                return subprocess.Popen(['busctl','--user','call',w.tray.bus.get_unique_name(),
+                                         PATH,ITEM,'Activate','ii','0','0'])
+        if isinstance(w.tray,Gtk.StatusIcon):
+            w.iconify()
+            request=None
+        else:
+            request=activate()
         yield 600
         assert w.hidden_by_tray and not w.get_visible()
-        w.tray_toggle()
+        assert request is None or request.wait(timeout=1)==0
+        request=activate()
         yield 500
+        assert request is None or request.wait(timeout=1)==0
         assert w.get_visible() and not w.hidden_by_tray
+        if not isinstance(w.tray,Gtk.StatusIcon):
+            assert w.tray_minimize.get_visible()
+            w.tray_minimize.clicked()
+            yield 300
+            assert w.hidden_by_tray and not w.get_visible()
+            request=activate()
+            yield 500
+            assert request.wait(timeout=1)==0 and w.get_visible()
+            w.controls['hide_tray'].set_active(False)
+            assert not w.tray_minimize.get_visible()
+            assert 'minimize' in w.get_titlebar().get_decoration_layout()
+            print('Header button OK')
         print('Restore OK')
     else:
+        assert not w.controls['hide_tray'].get_sensitive() and w.get_visible()
         print('No embedded tray')
     code='import time,threading;threading.Thread(target=time.sleep,args=(30,),daemon=True).start();time.sleep(30)'
     command=shlex.join([sys.executable,'-c',code])

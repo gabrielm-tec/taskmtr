@@ -190,6 +190,15 @@ class TaskTools:
         else:
             from indicator import Indicator
             self.tray=Indicator(self)
+            # GTK 3 does not reliably report compositor minimization on Wayland.
+            button=Gtk.Button.new_from_icon_name('window-minimize-symbolic',Gtk.IconSize.BUTTON)
+            button.set_no_show_all(True)
+            button.set_relief(Gtk.ReliefStyle.NONE)
+            button.set_tooltip_text(tr('Hide from taskbar when minimized'))
+            button.get_accessible().set_name(button.get_tooltip_text())
+            button.connect('clicked',self.tray_toggle)
+            self.get_titlebar().pack_end(button)
+            self.tray_minimize=button
         self.connect('window-state-event',self.minimize_tray)
         def shutdown(*_):
             self.hidden_by_tray=False
@@ -200,6 +209,11 @@ class TaskTools:
     def tray_state(self,*_):
         embedded=self.tray.is_embedded() and self.prefs['tray']
         if not isinstance(self.tray,Gtk.StatusIcon):
+            custom=embedded and self.prefs['hide_tray']
+            if custom != self.tray_minimize.get_visible():
+                self.get_titlebar().set_decoration_layout(
+                    ':maximize,close' if custom else ':minimize,maximize,close')
+                self.tray_minimize.set_visible(custom)
             self.controls['tray'].set_tooltip_text(None if embedded else tr('Only available when the tray icon is connected.'))
         self.controls['hide_tray'].set_sensitive(embedded)
         if not embedded and self.hidden_by_tray:
@@ -234,6 +248,15 @@ class TaskTools:
         GLib.timeout_add(160,restored)
 
     def tray_toggle(self,*_):
+        # Wayland compositors may never report ICONIFIED to GTK 3.
+        if not isinstance(self.tray,Gtk.StatusIcon):
+            if (self.get_visible() and self.prefs['tray'] and self.prefs['hide_tray']
+                    and self.tray and self.tray.is_embedded()):
+                self.hidden_by_tray=True
+                self.hide()
+            else:
+                self.tray_show()
+            return
         if self.get_visible() and self.get_window() and not self.get_window().get_state() & Gdk.WindowState.ICONIFIED:
             self.iconify()
         else:

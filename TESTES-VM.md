@@ -18,7 +18,7 @@ printf '%s / %s\n' "$XDG_CURRENT_DESKTOP" "$XDG_SESSION_TYPE"
 python3 --version
 ```
 
-Em Debian e Kubuntu amd64, teste o instalador em uma VM limpa com `sudo apt install ./taskmtr_0.1.0_amd64.deb` e abra `taskmtr` pelo menu ou terminal. No Fedora, instale `sudo dnf install python3-gobject python3-cairo gtk3 iproute` e execute `python3 taskmtr.py` na pasta extraída do ZIP de fontes. O modo fonte puro não instala o auxiliar de processos e não usa os módulos nativos. Registre essa diferença nos resultados. Não converta o DEB em RPM para validar a integração administrativa.
+Em Debian e Kubuntu amd64, teste o instalador em uma VM limpa com `sudo apt install ./taskmtr_0.1.1_amd64.deb` e abra `taskmtr` pelo menu ou terminal. No Fedora, instale `sudo dnf install python3-gobject python3-cairo gtk3 iproute` e execute `python3 taskmtr.py` na pasta extraída do ZIP de fontes. O modo fonte puro não instala o auxiliar de processos e não usa os módulos nativos. Registre essa diferença nos resultados. Não converta o DEB em RPM para validar a integração administrativa.
 
 ## Critérios de aceitação
 

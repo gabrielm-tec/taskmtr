@@ -62,7 +62,7 @@ Icon=taskmtr
 Categories=System;Monitor;
 Terminal=false
 EOF
-version=0.1.0
+version=0.1.1
 cat > "$root/DEBIAN/control" <<EOF
 Package: taskmtr
 Version: $version
